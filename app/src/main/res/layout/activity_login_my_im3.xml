@@ -1,0 +1,249 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".LoginMyIM3">
+
+    <TextView
+        android:id="@+id/Judul"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        android:layout_margin="110dp"
+        android:textSize="30dp"
+        android:textStyle="bold"
+        android:text="Selamat Datang"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"/>
+
+    <TextView
+        android:id="@+id/Judul2"
+        app:layout_constraintTop_toBottomOf="@+id/Judul"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        android:textSize="13dp"
+        android:textColor="#808080"
+        android:layout_margin="5dp"
+        android:text="Masuk lebih cepat dengan menggunakan akun media sosial kamu"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"/>
+
+    <Button
+        android:id="@+id/Google"
+        app:layout_constraintTop_toBottomOf="@+id/Judul2"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        android:textStyle="bold"
+        android:textColor="@color/black"
+        android:text="Google"
+        android:background="@drawable/outline"
+        android:layout_margin="15dp"
+        android:layout_width="match_parent"
+        android:layout_height="45dp"/>
+
+
+    <Button
+        android:id="@+id/Facebook"
+        app:layout_constraintTop_toBottomOf="@+id/Google"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        android:textStyle="bold"
+        android:text="Facebook"
+        android:backgroundTint="#1877F2"
+        android:layout_margin="15dp"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"/>
+
+    <View
+        android:id="@+id/GarisKiri"
+        android:layout_width="0dp"
+        android:layout_height="1dp"
+        android:background="#4D808080"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toStartOf="@id/Judul3"
+        app:layout_constraintTop_toTopOf="@id/Judul3"
+        app:layout_constraintBottom_toBottomOf="@id/Judul3"
+        android:layout_marginEnd="8dp"/>
+
+    <TextView
+        android:id="@+id/Judul3"
+        app:layout_constraintTop_toBottomOf="@+id/Facebook"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        android:layout_marginTop="40dp"
+        android:textSize="13sp"
+        android:textColor="#808080"
+        android:text="Atau masuk dengan nomor IM3"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"/>
+
+    <View
+        android:id="@+id/garisKanan"
+        android:layout_width="0dp"
+        android:layout_height="1dp"
+        android:background="#4D808080"
+        app:layout_constraintStart_toEndOf="@id/Judul3"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="@id/Judul3"
+        app:layout_constraintBottom_toBottomOf="@id/Judul3"
+        android:layout_marginStart="8dp"/>
+
+    <TextView
+        android:id="@+id/nomor"
+        app:layout_constraintTop_toBottomOf="@+id/Judul3"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintBottom_toTopOf="@+id/layoutNomor"
+        android:layout_marginLeft="10dp"
+        android:textStyle="bold"
+        android:text="Nomor IM3"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"/>
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/layoutNomor"
+        android:layout_width="0dp"
+        android:background="@drawable/bg_input"
+        app:layout_constraintTop_toBottomOf="@id/nomor"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_margin="20dp"
+        android:layout_height="44dp">
+
+        <TextView
+            android:id="@+id/tvKode"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="+62"
+            android:textStyle="bold"
+            android:textSize="18sp"
+            android:layout_marginStart="15dp"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintBottom_toBottomOf="parent"/>
+
+        <View
+            android:id="@+id/garis"
+            android:layout_width="1dp"
+            android:layout_height="30dp"
+            android:background="#CCCCCC"
+            android:layout_marginStart="10dp"
+            app:layout_constraintStart_toEndOf="@id/tvKode"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintBottom_toBottomOf="parent"/>
+
+        <EditText
+            android:id="@+id/etNomor"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:background="@null"
+            android:textSize="18sp"
+            android:inputType="phone"
+            android:layout_marginStart="10dp"
+            android:layout_marginEnd="15dp"
+            app:layout_constraintStart_toEndOf="@id/garis"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintBottom_toBottomOf="parent"/>
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <Button
+        android:id="@+id/Lanjutkan"
+        app:layout_constraintTop_toBottomOf="@id/layoutNomor"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        android:textStyle="bold"
+        android:textColor="#A9A9A9"
+        android:text="Lanjutkan"
+        android:backgroundTint="#E0E0E0"
+        android:layout_margin="15dp"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"/>
+
+    <TextView
+        android:id="@+id/dengan"
+        app:layout_constraintTop_toBottomOf="@+id/Lanjutkan"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        android:layout_margin="45dp"
+        android:textSize="15sp"
+        android:text="Dengan masuk aplikasi, kamu setuju dengan"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"/>
+    <TextView
+        android:id="@+id/Syarat"
+        app:layout_constraintTop_toBottomOf="@+id/dengan"
+        app:layout_constraintStart_toStartOf="parent"
+        android:layout_marginStart="50dp"
+        android:textStyle="bold"
+        android:text="Syarat dan Ketentuan"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"/>
+
+    <TextView
+        android:id="@+id/serta"
+        app:layout_constraintTop_toBottomOf="@+id/dengan"
+        app:layout_constraintStart_toEndOf="@+id/Syarat"
+        android:layout_marginStart="3dp"
+        android:text="serta"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"/>
+
+    <TextView
+        android:id="@+id/Kebijakan"
+        app:layout_constraintTop_toBottomOf="@+id/dengan"
+        app:layout_constraintStart_toEndOf="@+id/serta"
+        android:layout_marginStart="3dp"
+        android:textStyle="bold"
+        android:text="Kebjikan Privasi"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"/>
+
+    <TextView
+        android:id="@+id/yang"
+        app:layout_constraintTop_toBottomOf="@id/dengan"
+        app:layout_constraintStart_toEndOf="@+id/Kebijakan"
+        android:layout_marginStart="3dp"
+        android:text="Yang"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"/>
+
+    <TextView
+        android:id="@+id/berlaku"
+        app:layout_constraintTop_toBottomOf="@+id/serta"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:text="berlaku"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"/>
+
+    <TextView
+        android:id="@+id/keuntungan"
+        app:layout_constraintTop_toBottomOf="@+id/berlaku"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="20dp"
+        android:text="Cari tahu keuntungan Masuk dengan nomor IM3"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"/>
+
+    <Button
+        android:id="@+id/CariTahu"
+        app:layout_constraintTop_toBottomOf="@id/keuntungan"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        android:textStyle="bold"
+        android:textColor="#ED1C24"
+        android:text="Cari tahu"
+        android:backgroundTint="#E0E0E0"
+        android:layout_margin="15dp"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"/>
+
+
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>
